@@ -397,5 +397,82 @@ h2 {
 }
 
 
+/* Writing section: responsive grid */
+
+.writing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.writing-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100px;
+    padding: 20px;
+    box-sizing: border-box;
+
+    border: 1px solid #333;
+    border-radius: 8px;
+
+    text-align: center;
+    font-variant: small-caps;
+    letter-spacing: 1.5px;
+
+    transition: all 0.3s ease;
+}
+
+.writing-card a {
+    display: block;
+    width: 100%;
+    color: #333;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.writing-card:hover {
+    background-color: #FFA500;
+    border-color: #FFA500;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.writing-card:hover a {
+    color: #fff;
+}
+
+.writing-year {
+    display: block;
+    margin-top: 8px;
+    font-family: 'Helvetica', sans-serif;
+    font-size: 12px;
+    font-variant: normal;
+    letter-spacing: 0.5px;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+    .writing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 550px) {
+    .writing-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .writing-card {
+        min-height: 80px;
+    }
+}
+
+
 
 
